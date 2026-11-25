@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "isitsolved": {
+      "type": "http",
+      "url": "https://isitsolved.com/mcp",
+      "headers": { "Authorization": "Bearer ${ISITSOLVED_KEY}" }
+    }
+  }
+}
