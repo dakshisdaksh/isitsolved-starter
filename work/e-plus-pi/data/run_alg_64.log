@@ -1,0 +1,1 @@
+{"D_enclosure_digits": 1000000, "degree": 64, "scale_bits_s": 65000, "lll_seconds": 562.6, "log10_Hmax": 300.057, "H_proved_euclidean_norm_at_least_excluded": "~10^300.06", "log2_Delta": 4.011, "shortest_lll_vector_log10_norm": 302.3, "residual_bits_of_shortest": 996}

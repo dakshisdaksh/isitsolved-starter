@@ -1,0 +1,21 @@
+{
+ "D": 1000000,
+ "prec_bits": 3322185,
+ "versions": {
+  "gmpy2": "2.2.1",
+  "mpfr": "MPFR 4.2.1",
+  "mpmath": "1.3.0",
+  "mpmath_backend": "gmpy"
+ },
+ "methodA_seconds": 2.9,
+ "methodA_to_decimal_seconds": 0.39,
+ "width_of_enclosure_ulps_at_1e-D": 0,
+ "methodB_seconds": 1.39,
+ "len_digits": 1000001,
+ "first_diff_lower_vs_upper": null,
+ "first_diff_methodA_vs_methodB": null,
+ "certified_significant_digits": 1000001,
+ "sha256_digit_file": "c3e85097307935c44f0d135a6b0b0a36c32b7a0639c997b859f00703dfe853e5",
+ "head": "5.859874482048838473822930854632165381954416493075065395941912",
+ "tail_last_50_certified": "99799953661374795621861632680435888282553473686340"
+}

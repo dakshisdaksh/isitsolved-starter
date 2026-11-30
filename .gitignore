@@ -1,3 +1,5 @@
 .isitsolved-key
 lean/.lake/
 *.olean
+.venv/
+__pycache__/
